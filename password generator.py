@@ -1,4 +1,4 @@
-import random
+import secrets
 import string
 
 while(1): 
@@ -11,6 +11,6 @@ while(1):
 
  all = lower + upper + number + symbols
 
- temp = random.sample(all,length)
+ temp = secrets.choices(all, k=length)
  password ="".join(temp)
  print(password)
